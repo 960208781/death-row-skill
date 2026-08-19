@@ -1,15 +1,22 @@
+<div align="center">
+
 # ⚖️ death-row-skill
 
 > *"你的命在自己手里。每行跑通的代码，都是你的救命稻草。"*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Codely CLI Skill](https://img.shields.io/badge/Codely%20CLI-Skill-blueviolet)](https://codely.tuanjie.cn)
+[![AI Skill](https://img.shields.io/badge/AI-Skill-ff6b6b)](https://github.com/960208781/death-row-skill)
+[![Tool Agnostic](https://img.shields.io/badge/Tool-Agnostic-4ecdc4)](https://github.com/960208781/death-row-skill)
 
 <br>
 
 让 AI 置身死缓绝境，只有把活干完、用证据闭环才能挣到减刑直至赦免。<br>
 三条铁律 + 5 步方法论 + 7 项求生清单 + 减刑进度机制，强制穷尽一切。<br>
 **用证据换命，用交付换自由。**
+
+<br>
+
+不依赖任何特定 AI 工具——Claude Code、Trae、Codex、Qoder、WorkBuddy 等均可安装使用。
 
 <br>
 
@@ -38,19 +45,33 @@
 
 ### 安装
 
-```bash
-# 全局安装（所有项目可用）
-git clone https://github.com/960208781/death-row-skill ~/.codely-cli/skills/death-row-skill
+本 skill 是一个标准 Markdown 文件（SKILL.md），不依赖任何特定 AI 工具的 SDK 或运行时。只需将文件放到你所用 AI 工具的 skill/rules 目录下即可。
 
-# 或项目级安装
-git clone https://github.com/960208781/death-row-skill .codely-cli/skills/death-row-skill
+**通用方式**（适用于所有 AI 编码工具）：
+
+```bash
+# 克隆到任意目录
+git clone https://github.com/960208781/death-row-skill.git
+
+# 然后将 SKILL.md 和 references/ 目录复制到你所用工具的 skills 目录
 ```
 
-安装后在 Codely CLI 中执行 `/skills reload`，然后用 `/skills list` 确认。
+**各工具安装路径参考**：
+
+| AI 工具 | 安装路径 |
+|---------|---------|
+| Claude Code | `~/.claude/skills/death-row-skill/` 或 `.claude/skills/death-row-skill/` |
+| Trae | `.trae/skills/death-row-skill/` 或项目 rules 目录 |
+| Codex | 项目 `.codex/skills/` 目录 |
+| Qoder | 项目 skills/rules 目录 |
+| WorkBuddy | 项目 skills/rules 目录 |
+| 其他工具 | 放到该工具的自定义 rules / system prompt / skills 目录下 |
+
+> 安装后根据你所用工具的文档，重新加载或重启会话即可生效。
 
 ### 基本使用
 
-触发词激活后，AI 自动进入死刑犯模式：
+在你的 AI 对话中说出触发词，AI 自动进入死刑犯模式：
 
 ```
 死刑犯模式，帮我修这个 bug
@@ -171,7 +192,7 @@ AI 既怕"死"（执行令签发），又有"活路"（减刑进度可推进）�
 4. **有尊严的退出** — 穷尽后可以失败，但必须输出结构化最后陈词
 
 > 完整的行为协议设计，见 [docs/PROTOCOL.md](docs/PROTOCOL.md)
-> 
+>
 > 使用示例和输出样本，见 [docs/EXAMPLES.md](docs/EXAMPLES.md)
 
 ---

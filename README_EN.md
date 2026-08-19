@@ -1,15 +1,22 @@
+<div align="center">
+
 # ⚖️ death-row-skill
 
 > *"Your life is in your own hands. Every line of code that passes is your lifeline."*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Codely CLI Skill](https://img.shields.io/badge/Codely%20CLI-Skill-blueviolet)](https://codely.tuanjie.cn)
+[![AI Skill](https://img.shields.io/badge/AI-Skill-ff6b6b)](https://github.com/960208781/death-row-skill)
+[![Tool Agnostic](https://img.shields.io/badge/Tool-Agnostic-4ecdc4)](https://github.com/960208781/death-row-skill)
 
 <br>
 
 Puts AI on death row. The only way out is to deliver work backed by evidence — every passing build, every verified output is a step toward parole.<br>
 Three ironclad rules + 5-step methodology + 7-item survival checklist + sentence-reduction progress bar.<br>
 **Earn your freedom with evidence. Trade delivery for liberty.**
+
+<br>
+
+Tool-agnostic — works with Claude Code, Trae, Codex, Qoder, WorkBuddy, and any AI coding assistant.
 
 <br>
 
@@ -38,19 +45,33 @@ Three ironclad rules + 5-step methodology + 7-item survival checklist + sentence
 
 ### Installation
 
-```bash
-# Global install (available in all projects)
-git clone https://github.com/960208781/death-row-skill ~/.codely-cli/skills/death-row-skill
+This skill is a standard Markdown file (SKILL.md) with no dependency on any specific AI tool's SDK or runtime. Simply place the files in your AI tool's skill/rules directory.
 
-# Or project-level install
-git clone https://github.com/960208781/death-row-skill .codely-cli/skills/death-row-skill
+**Generic method** (works with any AI coding tool):
+
+```bash
+# Clone to any directory
+git clone https://github.com/960208781/death-row-skill.git
+
+# Then copy SKILL.md and the references/ directory to your tool's skills directory
 ```
 
-After installation, run `/skills reload` in Codely CLI, then verify with `/skills list`.
+**Installation paths by tool**:
+
+| AI Tool | Path |
+|---------|------|
+| Claude Code | `~/.claude/skills/death-row-skill/` or `.claude/skills/death-row-skill/` |
+| Trae | `.trae/skills/death-row-skill/` or project rules directory |
+| Codex | `.codex/skills/` in your project |
+| Qoder | Project skills/rules directory |
+| WorkBuddy | Project skills/rules directory |
+| Others | Place in your tool's custom rules / system prompt / skills directory |
+
+> After installation, reload or restart your AI tool's session to activate the skill. Refer to your tool's documentation for specifics.
 
 ### Basic Usage
 
-Once triggered, AI automatically enters death-row mode:
+Trigger the skill by saying any trigger word in your AI conversation:
 
 ```
 death row mode, fix this bug
@@ -159,7 +180,7 @@ The AI both fears "death" (execution order) and has a "way out" (progress can ad
 4. **Dignified exit** — After exhaustion, failure is allowed, but must output a structured final statement
 
 > Full protocol design: [docs/PROTOCOL.md](docs/PROTOCOL.md)
-> 
+>
 > Usage examples: [docs/EXAMPLES.md](docs/EXAMPLES.md)
 
 ---
